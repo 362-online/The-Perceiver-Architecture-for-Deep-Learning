@@ -1,0 +1,4 @@
+因为文件太大，我把官方给的三个数据集删去了，有需要的可以通过链接: https://pan.baidu.com/s/1MMwB6bBaQytJVD7LB-M0Ug?pwd=5fy8 提取码: 5fy8 下载到DataSet
+因为文件太大，我把add代码生成的用于给模型训练的数据集删除了，有需求的可以跑add代码再次生成出来
+这是我从服务器里拉文件夹的指令：scp -r -P 20083 root@connect.bjb2.seetacloud.com:/tmp/pycharm_project_718/perceiver_model_final .
+如果有学弟学妹想沿用我的项目，可以通过邮件询问我，我可以给予辅导！
